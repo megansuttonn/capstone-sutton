@@ -1,0 +1,37 @@
+"0","discrim_mentalhealth <- data |>
+  select(`Discrimination Count`, `PHQ-9`, `GAD-7`, `FS`, `BRS`) |>
+  rename(
+    depression = `PHQ-9`,
+    anxiety = `GAD-7`,
+    flourishing = `FS`,
+    resilience = `BRS`
+  ) |>
+  mutate(
+    discrimination = case_when(
+      `Discrimination Count` == 0 ~ ""No"",
+      `Discrimination Count` > 0 ~ ""Yes"",
+      TRUE ~ NA_character_
+    )
+  ) |>  
+  mutate(
+    discrimination = factor(
+      discrimination,
+      levels = c(""No"", ""Yes"")
+    ) |>
+  mutate(
+    discrimination = factor(discrimination),
+    discrimination = relevel(discrimination), ref = ""No"")
+  ) |>
+  mutate(
+  depression = na_if(depression, -99),
+  anxiety = na_if(anxiety, -99),
+  flourishing = na_if(flourishing, -99),
+  resilience = na_if(resilience, -99)
+)
+"
+"1","[1m[33mError[39m in `mutate()`:[22m
+[38;5;232m[36mℹ[38;5;232m In argument: `discrimination = mutate(...)`.[39m
+[1mCaused by error in `UseMethod()`:[22m
+[33m![39m no applicable method for 'mutate' applied to an object of class ""factor""
+[90mRun `]8;;x-r-run:rlang::last_trace()rlang::last_trace()]8;;` to see where the error occurred.[39m
+"

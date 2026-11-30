@@ -1,0 +1,33 @@
+#testing gaussian models
+
+m_gauss0 <- glmmTMB(
+  depression ~ 1, 
+  data = analysis_data,
+  family = gaussian(link = "identity")
+)
+
+m_gauss1 <- glmmTMB(
+  depression ~ discrimination, 
+  data = analysis_data,
+  family = gaussian(link = "identity")
+)
+
+m_gauss2 <- glmmTMB(
+  depression ~ discrimination + anxiety, 
+  data = analysis_data,
+  family = gaussian(link = "identity")
+)
+
+m_gauss3 <- glmmTMB(
+  depression ~ discrimination + anxiety + resilience, 
+  data = analysis_data,
+  family = gaussian(link = "identity")
+)
+
+m_gauss4 <- glmmTMB(
+  depression ~ discrimination + anxiety + resilience + flourishing, 
+  data = analysis_data,
+  family = gaussian(link = "identity")
+)
+
+gauss_tests <- anova(m_gauss0, m_gauss1, m_gauss2, m_gauss3, m_gauss4)

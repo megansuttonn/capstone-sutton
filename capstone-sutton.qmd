@@ -1,0 +1,570 @@
+---
+title: "University Student Depression Exacerbated by Psychological Stressors"
+subtitle: "Exploring Undergraduate Mental Health via Multiple Linear Regression"
+author: "Megan Sutton"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    code-fold: show
+    code-tools: true
+    embed-resources: true
+    theme: cosmo
+execute:
+  echo: true
+  warning: false
+  message: false
+---
+
+# Introduction
+
+University student mental health has been identified as a substantial public health priority, as a growing body of evidence suggests that mental health concerns are widespread among students and are rapidly rising (Ahluwalia et al., 2022; Lipson et al., 2018; Oswalt et al., 2018). Specifically, there is empirical evidence to show higher incidence of depression in university students compared to the general population, likely contributing to low grades, difficulty concentrating, social isolation, and higher incidence of drop-out (Hysenbegasi et al., 2005; Megivern et al., 2003; Zajac et al., 2023). 
+
+Research attention has been directed to explore the effects of psychological stressors which may contribute to these adverse rates of depression. Meta-analytic evidence identified lifetime experiences of discrimination (i.e., the unfair treatment of individuals on the basis of socially determined characteristics, such as race, gender, sexual orientation, weight status; Fibbi et al., 2021; Williams et al., 2019) as significant risk factors of poor student mental health (Sheldon et al., 2021). Discrimination has been recognized as a chronic stressor, where frequent experiences of discrimination are associated with substantial disparities in overall wellbeing, potentially heightening one’s risk for depressive symptoms (Pascoe & Richman, 2009; Williams et al., 2002). Navigating the transition to higher education introduces a unique set of psychosocial stressors for university students, and for those who hold marginalized identities, discrimination may negatively impact these challenges in ways that meaningfully undermine their mental health (Brandt et al., 2022; Pascoe & Richman, 2009). 
+
+Existing literature has also highlighted the adverse effects of co-occuring psychological indicators, where poor mental health may prompt, intensify, or prolong depressive symptoms (Usdupa et al., 2023). For instance, research suggests that anxiety and depression are closely related, where experiencing anxiety symptoms is associated with more severe and persistent depressive symptoms (Hohls et al., 2021). Further, there has been recent attention on the low rates of positive indicators of mental health and well-being, including resilience (Chua et al., 2022) and flourishing (Dubovi & Edwards, 2025). In addition to being independently associated with adaptive academic outcomes (Datu, 2015), resilience and flourishing are considered key coping strategies to combat and overcome psychological challenges (Knoesen & Naude, 2017; Rule et al., 2024; Suhaimi et al., 2024). Thus, students with poor mental health across other indicators (i.e., high levels of anxiety symptoms, low levels of resilience and flourishing) may further compound university student depression. Given the severity of university student mental wellbeing, research attention must be drawn to explore the effects of various predicting variables on reported student depression.
+As such, this research aims to answer the following research question: Are experiences of discrimination, anxiety symptoms, resilience levels, and flourishing levels associated with university student depressive symptoms? Considering the cost of rising mental health concerns for both students and universities, addressing student mental health is a critical research and practice priority. Research focused on identifying psychological risk factors for poor student mental health can help inform prevention and early intervention efforts (Knoesen & Naude, 2017; Rule et al., 2024; Tan et al., 2023). Given existing literature, researchers predict the following:
+
+- Depression in students who experience discrimination will be higher than in those who do not.
+- Depression in students who report experiencing anxiety symptoms will be higher than in those who do not.
+- Depression in students who report lower levels of resilience will be higher than in those who report higher levels of resilience.
+- Depression in students who report lower levels of flourishing will be higher than in those who report higher levels of flourishing.
+- Given psychological stressors (i.e., discrimination) and indicators (i.e., anxiety, resilience, flourishing) are often related to   depression and are associated with each other, I predict that these variables will all contribute uniquely and significantly to the depression   levels in university students.
+
+# Methodology
+
+### Data source
+The present study uses baseline data from a longitudinal survey-based prospective cohort study which aimed to identify protective and risk factors which contributed to undergraduate student’s mental health (Brogly et al., 2021). The study was conducted virtually with Western University and included enrolled undergraduate students. Ethical approval was obtained by the Non-Medical Research Ethics Board of Western University. 
+
+### Participants & Observations
+Undergraduate students from Western University were recruited via campus-wide mass emailing systems and participants provided written informed consent. Following informed consent and screening for inclusion criteria, participants were invited to complete a cross-sectional, online baseline survey and subsequent weekly surveys. Only cross-sectional baseline survey data were used for the present study. Recruitment was ongoing over the entirety of the study period, thus data collection from the baseline survey was completed from November 2020 to October 2021. Participants reported information surrounding their mental health (i.e., depressive symptoms, anxiety symptoms, resilience, flourishing) and experiences of discrimination.
+
+### Measures
+Discrimination was measured using the Everyday Discrimination Scale (EDD; Williams et al., 1997), which has demonstrated validity evidence in college students (Greenfield et al., 2021). Respondents were asked to describe how often they have been treated with less courtesy and respect than other people over the course of their lifetime. Frequency responses were captured via a 5-point Likert scale ranging from ‘less than once a year’ to ‘almost every day’. Subsequently, participants were asked to attribute the main reason(s) for these discriminatory experiences (e.g., gender, race, age, sexual orientation, education). The EDD has been previously used to explore experiences of discrimination in college students (Führer et al., 2024; González et al., 2025). For the sake of this analysis, these scores were converted to a dichotomous indicator (i.e., any discrimination: yes/no) to reflect the presence or absence of lifetime discrimination across any domain.
+
+Depressive symptoms were measured using the Patient Health Questionnaire (PHQ-9; Kroenke et al., 2001). The PHQ-9 is a validated 9-item scale which asks respondents how often they have been bothered by a list of problems over the past 2 weeks (e.g., little interest or pleasure in doing things’ and ‘feeling down, depressed, or hopeless’). The PHQ-9 has been tested and used in numerous undergraduate samples, demonstrating high construct validity and reliability in the measurement of depressive symptoms in this population (Du et al., 2017; Keum et al., 2018; Makhubela & Khumalo, 2023).
+
+Anxiety symptoms were measured using the Generalized Anxiety Disorder Scale (GAD-7; Spitzer et al., 2006). The GAD-7 is a validated 7-item scale which asks respondents how often they have been bothered by a list of problems over the past 2 weeks (e.g., ‘feeling nervous, anxious or on edge’ and ‘not being able to stop or control worrying’). The GAD-7 has been tested and used in numerous undergraduate samples, demonstrating high construct validity and reliability in the measurement of anxiety symptoms in this population (Sriken et al., 2021; White & Karr, 2023).
+Flourishing was measured using the Flourishing Scale (FS; Diener et al., 2009). The FS is a validated 8-item scale which measures respondent’s self-perceived success in important areas (e.g., relationships, self-esteem, purpose, optimism). Items include ‘I lead a purposeful and meaningful life’ and ‘my social relationships are supportive and rewarding’. Responses are measured on a 7-part Likert scale measuring agreement from ‘strongly disagree’ to ‘strongly agree’. The scale yields a single psychological wellbeing score with scores ranging from 8-56, where higher scores indicate a respondent with many psychological resources and strengths. The psychometric properties of the FS were tested and validated in samples of university students across several institutions, thus can effectively measure flourishing in undergraduate students (Diener et al., 2009).
+
+Resilience was measured using the Brief Resilience Scale (BRS; Smith et al., 2008). The BRS is a validated 6-item scale which measures one’s ability to ‘bounce back’ or recover from stress. Items include ‘I tend to bounce back quick after hard times’ and ‘it does not take me long to recover from a stressful event’. Responses are measured on a 5-part Likert scale measuring agreement from ‘strongly disagree’ to ‘strongly agree’. The psychometric characteristics of the BRS have been tested in student populations, suggesting the scale is valid and reliable in this population (Smith et al., 2008).
+
+### Data Preparation & Missing Data
+Given the aim of the proposed investigation, the initial dataset was prepared to appropriately analyze the variables of interest listed above. For the sake of this analysis, these scores were converted to a dichotomous indicator (i.e., any discrimination: yes/no) to reflect the presence or absence of lifetime discrimination across any domain. Students experiencing no discrimination were set as the reference group. Finally, any observations with at least one missing data across any included variable was excluded from analysis to ensure several multiple linear regressions could be fit to the data and compared to one another, assessing for the ideal model to describe the relationship between depression and several predictor variables. 
+
+```{r}
+#| label: Data Setup
+#| echo: TRUE
+#| output: FALSE
+
+# load necessary packages for future analyses
+library(dplyr)
+library(tidyr)
+library(ggplot2)
+library(broom)
+library(performance)
+library(gt)
+library(readxl)
+library(gtsummary)
+
+# load data to use for analysis
+data <- read_excel("discrimMHcapstone.xlsx")
+
+#creating dataset with variables of interest, changing the missing data from -99 to NA and discrimination into a dichotomous, categorical variable
+discrim_mentalhealth <- data |>
+  select(`Discrimination Count`, `PHQ-9`, `GAD-7`, `FS`, `BRS`) |>
+  rename(
+    depression = `PHQ-9`,
+    anxiety = `GAD-7`,
+    flourishing = `FS`,
+    resilience = `BRS`
+  ) |>
+  mutate(
+    discrimination = case_when(
+      `Discrimination Count` == 0 ~ "No",
+      `Discrimination Count` > 0 ~ "Yes",
+      TRUE ~ NA_character_
+    ),
+    discrimination = factor(
+      discrimination,
+      levels = c("No", "Yes")
+    ),
+    discrimination = relevel(discrimination, ref = "No"),
+    depression = na_if(depression, -99),
+    anxiety = na_if(anxiety, -99),
+    flourishing = na_if(flourishing, -99),
+    resilience = na_if(resilience, -99)
+  )
+
+```
+
+Researchers subsequently explored the data via descriptive statistics, examining predictor and outcome distribution. These findings are depicted in below.
+
+```{r}
+#| label: Categorical Descriptives
+#| echo: FALSE
+#| output: TRUE
+
+#exploring the categorical descriptive stats of the variable of interest
+categorical.descriptives <- discrim_mentalhealth |>
+  select(discrimination) |>
+  tbl_summary(
+    label = list(
+      discrimination ~ "Discrimination Experienced"
+    ),
+    type = all_categorical() ~ "categorical",
+    statistic = all_categorical() ~ "{n} ({p}%)",
+    missing = "ifany"
+  )
+
+categorical.descriptives
+```
+
+```{r}
+#| label: Continuous Descriptives
+#| echo: FALSE
+#| output: TRUE
+
+#exploring the continuous descriptive stats of the variables of interest, accounting for missing variables
+continuous.descriptives <- discrim_mentalhealth |>
+  summarise(
+    across(
+      c(depression, anxiety, flourishing, resilience),
+      list(Mean = ~ mean(.x, na.rm = TRUE),
+           SD = ~ sd(.x, na.rm = TRUE),
+           Minimum = ~ min(.x, na.rm = TRUE),
+           Maximum = ~ max(.x, na.rm = TRUE)
+           ) 
+      ) 
+    ) |>
+      pivot_longer(
+        everything(),
+        names_to = c("Variable", ".value"),
+        names_sep = "_"
+  )
+
+#making a table for descriptive continuous variables
+continuous.descriptives |>
+  gt() |>
+  fmt_number(columns = where(is.numeric), decimals = 2)
+
+```
+
+```{r}
+#| label: Outcome Distribution
+#| echo: TRUE
+#| output: TRUE
+
+#visualizing relationships between outcome with various predictors
+ggplot(discrim_mentalhealth, aes(x = depression)) +
+  geom_histogram(
+    aes(y = after_stat(density)),
+    bins = 15,
+    fill = "#669BBC",
+    color = "white",
+    alpha = 0.8
+  ) +
+  geom_density(
+    linewidth = 0.9,
+    color = "#9A3038"
+  ) +
+  labs(
+    x = "Depression",
+    y = "Density"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    panel.grid = element_blank(),       # Remove gridlines
+    axis.line = element_line(color = "black", linewidth = 0.5) # Solid axes
+  )
+
+```
+
+Researchers then investigated associations between each predictor and student depression scores.
+
+```{r}
+#| label: depression-scatterplot
+#| echo: TRUE
+#| output: TRUE
+
+# visualize the relationship between flourishing and the outcome
+ggplot(discrim_mentalhealth, aes(x = anxiety, y = depression)) +
+  geom_point(alpha = 0.75) +
+  geom_smooth(
+    method = "lm",
+    se = TRUE,
+    color = "#27638A"
+  ) +
+  labs(
+    x = "Anxiety",
+    y = "Depression"
+  ) +
+  theme_minimal(base_size = 12)
+```
+```{r}
+#| label: resilience-scatterplot
+#| echo: TRUE
+#| output: TRUE
+
+# visualize the relationship between flourishing and the outcome
+ggplot(discrim_mentalhealth, aes(x = resilience, y = depression)) +
+  geom_point(alpha = 0.75) +
+  geom_smooth(
+    method = "lm",
+    se = TRUE,
+    color = "#27638A"
+  ) +
+  labs(
+    x = "Resilience",
+    y = "Depression"
+  ) +
+  theme_minimal(base_size = 12)
+
+```
+
+```{r}
+#| label: flourishing-scatterplot
+#| echo: TRUE
+#| output: TRUE
+
+# visualize the relationship between flourishing and the outcome
+ggplot(discrim_mentalhealth, aes(x = flourishing, y = depression)) +
+  geom_point(alpha = 0.75) +
+  geom_smooth(
+    method = "lm",
+    se = TRUE,
+    color = "#27638A"
+  ) +
+  labs(
+    x = "Anxiety",
+    y = "Depression"
+  ) +
+  theme_minimal(base_size = 12)
+
+```
+
+### Analytic Strategy & Rationale for Candidate Models
+A series of nested, multiple linear regression models were estimated to examine the association between experiences of depression scores, accounting for discrimination, anxiety, resilience, and flourishing included as predictors. The analytic approach allows one to examine how the predicted depressive symptoms change as additional predictors are incorporated into the model. Discrimination was introduced first as the primary predictor, followed by anxiety, resilience, and flourishing. 
+
+The candidate models are depicted below.
+
+|  |  |  |
+|-------------------|------------------------|-----------------------------|
+| **Model** | **Predictors** | **Purpose** |
+| mod0: Null | Intercept only | Establish a baseline |
+| mod1: Discrimination | Discrimination | Evaluate the impact of discrimination |
+| mod2: Discrimination + Anxiety | Discrimination, Anxiety | Evaluate the additional contribution of anxiety |
+| mod3: Discrimination + Anxiety + Resilience | Discrimination, Anxiety, Resilience | Evaluate the additional contribution of resilience |
+| mod4: Discrimination + Anxiety + Resilience + Flourishing | Discrimination, Anxiety, Resilience, Flourishing | Evaluate the additional impact of flourishing |
+
+```{r}
+#| label: nested model generation
+#| echo: TRUE
+#| output: TRUE
+
+# making nested models to explore the depression of university students, investigating the additional variables contributing to the outcome
+
+#need to make a case-complete dataset so all models will be fitted against the same size of data
+analysis_data <- discrim_mentalhealth |>
+  select(depression, discrimination, anxiety,
+         resilience, flourishing) |>
+  drop_na()
+
+n <- nrow(analysis_data)
+
+# Intercept-only model
+mod0 <- lm(depression ~ 1, data = analysis_data)
+
+# Complaints model
+mod1 <- lm(depression ~ discrimination, data = analysis_data)
+
+# Complaints + Learning model
+mod2 <- lm(depression ~ discrimination + anxiety, analysis_data)
+
+# Expanded model
+mod3 <- lm(depression ~ discrimination + anxiety + resilience, data = analysis_data)
+
+# Complete model
+mod4 <- lm(depression ~ discrimination + anxiety + resilience + flourishing, data = analysis_data)
+
+summary(mod0)
+summary(mod1)
+summary(mod2)
+summary(mod3)
+summary(mod4)
+
+```
+
+Following model fitting, the performance of candidate models will be compared using model various fit statistics. These analyses will support the selection of the model which is the most defensible representation of the relationship between student depressive symptoms and various psychological stressors and indicators. 
+
+```{r}
+#| label: anova and performance comparison
+#| echo: TRUE
+#| output: TRUE
+#running analysis of variance to explore fitness of predicted models
+model.tests <- anova(mod0, mod1, mod2, mod3, mod4)
+
+#making a data frame of the model tests
+model.tests <- model.tests |>
+  select(Res.Df, Df, F, `Pr(>F)`) |>
+  rename(
+    residual.df = Res.Df,
+    nested.df = Df,
+    nested.f.statistic = F,
+    nested.p.value = `Pr(>F)`
+    )
+
+#performance statistics per model and creating consolidated data frame
+glance0 <- glance(mod0)
+glance1 <- glance(mod1)
+glance2 <- glance(mod2)
+glance3 <- glance(mod3)
+glance4 <- glance(mod4)
+
+glances <- rbind(glance0, glance1, glance2, glance3, glance4)
+
+#visualizing performance statistics in a table
+mods <- c(
+  "M0: Null",
+  "M1: Discrimination",
+  "M2: Discrimination + Anxiety",
+  "M3: Discrimination + Anxiety + Resilience",
+  "M4: Discrimination + Anxiety + Resilience + Flourishing"
+  )
+  
+comparison_table <- cbind(
+  Model = mods,
+  glances,
+  model.tests
+) |>
+  mutate(
+    delta.R2 = r.squared - lag(r.squared),
+    RMSE = c(
+      sqrt(mean(residuals(mod0)^2)),
+      sqrt(mean(residuals(mod1)^2)),
+      sqrt(mean(residuals(mod2)^2)),
+      sqrt(mean(residuals(mod3)^2)),
+      sqrt(mean(residuals(mod4)^2))
+    )
+  )
+
+#making a table with the performance statistics of each model
+comparison_table |>
+  select(
+    Model,
+    r.squared,
+    adj.r.squared,
+    RMSE,
+    delta.R2,
+    residual.df,
+    nested.df,
+    nested.f.statistic,
+    nested.p.value,
+    AIC,
+    BIC
+  ) |>
+  gt() |>
+  cols_label(
+    Model = "Model",
+    r.squared = "R²",
+    adj.r.squared = "Adjusted R²",
+    RMSE = "RMSE",
+    delta.R2 = "ΔR²",
+    residual.df = "Residual DF",
+    nested.df = "Nested DF",
+    nested.f.statistic = "Nested F",
+    nested.p.value = "Nested p",
+    AIC = "AIC",
+    BIC = "BIC",
+  ) |>
+  fmt_number(
+    columns = c(
+      r.squared,
+      delta.R2,
+      adj.r.squared,
+      RMSE,
+      nested.f.statistic,
+      AIC,
+      BIC
+    ),
+    decimals = 3
+  ) |>
+  fmt(
+    columns = nested.p.value,
+    fns = function(x) {
+      ifelse(
+        is.na(x),
+        "—",
+        ifelse(x < .001, "< .001", sprintf("%.3f", x))
+      )
+    }
+  ) |>
+  sub_missing(
+    columns = c(nested.df),
+    missing_text = "—"
+  )
+
+```
+
+Additionally, researchers utilized the compare performance function in R to confirm the most appropriate model.
+```{r}
+#| label: extra model comparison
+#| echo: TRUE
+#| output: TRUE
+
+performance_comparison <- compare_performance(
+  mod0,
+  mod1,
+  mod2,
+  mod3,
+  mod4,
+  rank = TRUE)
+
+performance_comparison
+
+```
+
+Given these findings, Model 4 (M4) was selected as the most appropriate model to explain the association between depression and included predictors.
+
+M4 report the largest proportion of variation in depressive symptoms, with an R² value of 0.624 and an adjusted R² value of 0.621. This suggests that accounting for discrimination, anxiety, resilience, and flourishing explains the most additional variation. The ΔR² value describes how much additional variation is explained by successive models. Though the largest jump occurs in M2, M3 and M4 all add additional variation, each of which is statistically significant. The RMSE value reported for M4 is also the smallest, revealing the least difference between predicted and actual values. Lastly, M4 has the lowest AIC and BIC values, suggesting superior quality of model fit while considering model complexity. 
+
+Taken together, Model 4 is likely the ideal model to describe the association between depression and various psychological stressors and indicators.
+
+```{r}
+#| label: model selection
+#| echo: TRUE
+#| output: TRUE
+
+#selecting the most appropriate model
+selected_row <- comparison_table |>
+  filter(nested.p.value < .05) |>
+  slice_tail(n = 1)
+
+#creating an object with our selected model's name for dynamic reporting
+selected_name <- selected_row$Model
+
+#case matching for dynamic reporting
+selected_model <- switch(
+  selected_name,
+  "M0: Null" = mod0,
+  "M1: Discrimination" = mod1,
+  "M2: Discrimination + Anxiety" = mod2,
+  "M3: Discrimination + Anxiety + Resilience" = mod3,
+  "M4: Discrimination + Anxiety + Resilience + Flourishing" = mod4
+  )
+
+```
+
+Lastly, prior to examining model findings, the selected model's compliance with assumptions and diagnostic tests will be conducted to inform the interpretation of the regression results.
+
+```{r}
+#| label: model assumptions
+#| echo: TRUE
+#| output: TRUE
+#| fig-width: 12
+#| fig-height: 10
+#| out-width: "100%"
+
+performance::check_model(mod4)
+
+```
+
+Several assumptions appear to be adequately satisfied. The posterior predictive check appears reasonably satisfied, as the model predicted lines generally resemble the observed data line. Regarding the model’s linearity, the reference line is approximately flat and horizontal, with only a few areas deviating from the desired shape. This suggests that the relationship between the predictors and the outcomes are adequately satisfied by the model, even though the dots range in residual values. There are no observations that disproportionately influence the fitted model, as shown in the influential observations graphs, where all points fall well inside the parameters. The residuals appear to be approximately normally distributed, as depicted in the normality of residuals graph, where nearly all dots fall close to the line. Lastly, the model reported low colinearity, or variance inflation factor, is quite low, thus does not inflate parameter uncertainty.
+
+Notably, the homogeneity of variance raises a potential problem. The reference line should be flat and horizontal, though the fitted line has a curved shape. The homoscedasticity of this model is not sufficiently satisfied, as the residual variability is not reasonably consistent across fitted values. As such, it is possible that the dispersion of errors is inconsistent, reducing confidence in the model as the reliability of various descriptive statistics is decreased.
+
+While most assumptions are reasonably satisfied, readers should acknowledge the homogeneity of variance in the interpretation of the results.
+
+We can further assess the quality of the selected model by exploring the findings from several diagnostic tests, depicted below.
+
+```{r}
+#| echo: TRUE
+#| output: TRUE
+#| fig-width: 12
+#| fig-height: 10
+#| out-width: "100%"
+
+op <- par(mfrow = c(2, 2))
+
+plot(selected_model)
+
+par(op)
+
+```
+
+
+The residuals vs. fitted plot suggest this model is well fit. The Q-Q plot suggests the data is approximately normally distributed. The scale location plot suggests the model has relatively equal error variance across all predicted values. The residuals vs. leverage plot suggests no observations which substantially influence the regression. Overall, these analyses suggest this is the appropriate model to proceed in predicting the relationship between depression and various psychological stressors and indicators.
+
+# Results
+
+The final analytic sample was comprised of `r n` Western University undergraduate students. 
+
+```{r}
+#| label: extract-coefficients
+
+coefficient_results <- tidy(
+  selected_model,
+  conf.int = TRUE,
+  conf.level = 0.95
+)
+
+```
+
+```{r}
+#| label: coefficient-table
+#| echo: TRUE
+#| output: TRUE
+#| tbl-cap: "Unstandardized regression coefficients for the selected model"
+
+coefficient_results |>
+  select(
+    term,
+    estimate,
+    std.error,
+    conf.low,
+    conf.high,
+    p.value
+  ) |>
+  gt() |>
+  cols_label(
+    term = "Predictor",
+    estimate = "Estimate",
+    std.error = "SE",
+    conf.low = "95% CI lower",
+    conf.high = "95% CI upper",
+    p.value = "p"
+  ) |>
+  fmt_number(
+    columns = c(
+      estimate,
+      std.error,
+      conf.low,
+      conf.high
+    ),
+    decimals = 3
+  ) |>
+  fmt(
+    columns = p.value,
+    fns = function(x) {
+      ifelse(
+        x < .001,
+        "< .001",
+        sprintf("%.3f", x)
+      )
+    }
+  )
+```
+
+The selected model suggests that, at baseline (i.e., when a student has experienced no discrimination and all other predictors are at 0), undergraduate students will score 13.965 on the PHQ-9. When a student reports experiencing discrimination, they will report 0.973 higher on the PHQ-9, compared to students who have not experienced discrimination, holding anxiety, resilience, and flourishing scores constant. For each one-point increase in anxiety scores, students' depression scores will increase 0.707 points, when discrimination, resilience, and flourishing are held constant. For each one-point increase in resilience scores, students' depression scores will decrease 0.594 points, when discrimination, anxiety, and flourishing are held constant. Lastly, for each one-point increase in flourishing scores, students' depression scores will decrease 0.202 points, when discrimination, anxiety, and resilience are held constant. Notably, all of these associations are statistically significant.
+
+# Discussion
+
+The present study aimed to examine whether experiences of discrimination, anxiety symptoms, resilience, and flourishing were associated with depressive symptoms among undergraduate students at Western University. Overall, findings suggest that considering multiple psychological stressors and indicators together provides a more comprehensive understanding of student depression than examining individual predictors in isolation, or ignoring them all together. Model comparisons further demonstrated that incorporating additional psychological indicators improved the explanatory capacity of the regression model. Although the largest increase in explained variance occurred when anxiety was introduced, adding resilience and flourishing also significantly improved model fit. The final model demonstrated the lowest root mean square error (RMSE), AIC, and BIC, suggesting that it provided the best overall balance of explanatory performance and model complexity among the candidate models. These findings, though are merely predictions, highlight the importance of considering multiple dimensions of psychological health when examining depressive symptoms in university students
+
+Notably, the final multiple linear regression model, which included all four predictors, only accounted for approximately 62.4% of the variance in depressive symptoms. While these findings suggest that discrimination, anxiety, resilience, and flourishing collectively provide meaningful information about differences in reported depression scores among undergraduate students, there is a substantial proportion of variance that remains unaccounted for. This model does not address all factors which contribute to student depression, thus future analyses should seek to close this gap and identify other salient predictors. 
+
+Several limitations should be considered when interpreting these findings. First, this study utilized cross-sectional, self-report data relying on recall, reducing the reliability and generalizability of the present findings. Further, the present study utilized baseline data which was collected from October 2020 to November of 2021 while students were experiencing social isolation due to mandated COVID-19 lockdowns. The COVID-19 pandemic had a significant impact on student’s mental health, as evidence suggests students reported a higher prevalence of depression and anxiety in response to the lockdown (Zarowski et al., 2024; Zhu et al., 2021). It is possible the global context may have negatively skewed data surrounding their mental health indicators. Second, for the purposes of the present analysis, discrimination data was reduced to a binary variable representing the presence or absence of any reported discrimination. Although this approach provided a straightforward way to examine whether students had experienced discrimination, it reduces the nuances researchers are able to extract from the findings. This method did not account for the frequency, severity, or specific nature of these experiences. As a result, students with considerably different experiences of discrimination were categorized together. Future research should seek to further parse out the nuances surrounding discriminatory experiences to gain a more accurate and comprehensive understanding of its relationship with depressive symptoms. Third, this study utilized data collected exclusively from undergraduate students at Western University. Though this provides an opportunity to examine a university student population, the findings may not generalize to students attending other institutions or individuals outside of higher education. Finally, although the diagnostic assessments suggested that several assumptions of multiple linear regression were reasonably satisfied, the assumption of homogeneity of variance was not adequately met, reducing the reliability and validity of the present findings. 
+
+Despite these limitations, the findings have several implications to address the evergrowing mental health crisis among university students and addresses gaps often unaddressed in psychological research. Current literature exploring student mental health often consider discrimination or anxiety in isolation and often completely omit positive psychological indicators. These findings provide a useful guide for post-secondary institutions, highlighting the value in offering support for those experiencing anxiety, fostering opportunities to develop resilience and flourishing, and addressing discrimination on campus in hopes of addressing student depression. Universities may use these findings to develop effective interventions, programs, resources, and policies to support a healthier student body. 
+
+
