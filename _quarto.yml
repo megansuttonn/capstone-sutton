@@ -1,0 +1,14 @@
+
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Capstone Assignment"
+
+format:
+  html:
+    toc: true
+    code-fold: true
+    code-tools: true
+    embed-resources: true
